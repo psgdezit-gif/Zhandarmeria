@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Жандармерия Российской империи — интерактивный урок</title>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3f8;--card:#fff;--ink:#14213d;--mut:#55627a;--blue:#2f6fb3;--navy:#14213d;--gold:#c9962b;--ok:#1b8a4b;--bad:#c0392b;--line:#d5deea;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1626;--card:#16223a;--ink:#eaf0fa;--mut:#a3b1c9;--blue:#6aa6e6;--navy:#0a1120;--gold:#e0b04a;--ok:#4cc27f;--bad:#ff7a6b;--line:#2a3a5a}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "PT Sans",system-ui,sans-serif}
+h1,h2{font-family:"PT Serif",Georgia,serif;line-height:1.2}
+header{background:linear-gradient(135deg,#1d3f72,#2f6fb3);color:#fff;padding:48px 20px 40px;text-align:center;border-bottom:5px solid var(--gold)}
+header h1{font-size:clamp(28px,6vw,48px);margin:0 0 10px}
+header p{margin:4px 0;opacity:.95}
+.author{margin-top:18px;display:inline-block;padding:8px 18px;border:1px solid #ffffff66;border-radius:999px;font-size:15px}
+.wrap{max-width:820px;margin:0 auto;padding:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0;box-shadow:0 2px 10px #0000000d}
+.card h2{margin:0 0 6px;font-size:24px}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.05em}
+.sticky{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--navy);color:#fff;padding:8px 16px;display:flex;justify-content:space-between;font-weight:700}
+.tl{border-left:3px solid var(--gold);margin:10px 0 0 8px;padding-left:16px}
+.tl div{margin:8px 0}.tl b{color:var(--blue)}
+.q{margin:14px 0;padding-top:12px;border-top:1px dashed var(--line)}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.opts label{border:1px solid var(--line);border-radius:10px;padding:7px 12px;cursor:pointer}
+.opts input{margin-right:6px}
+.opts label:has(input:checked){border-color:var(--blue);background:color-mix(in srgb,var(--blue) 15%,transparent)}
+select{font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
+button{font:700 16px "PT Sans";cursor:pointer;border:0;border-radius:10px;padding:10px 20px;background:var(--blue);color:#fff}
+button.sm{padding:4px 10px;background:var(--line);color:var(--ink)}
+.row{display:flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;margin:6px 0}
+.row span{flex:1}
+.res{margin-top:12px;font-weight:700;min-height:24px}
+.good{color:var(--ok)}.wrong{color:var(--bad)}
+.mk-ok{outline:2px solid var(--ok);border-radius:8px}.mk-bad{outline:2px solid var(--bad);border-radius:8px}
+#final{text-align:center}#final .big{font:700 46px "PT Serif",serif;color:var(--gold)}
+footer{text-align:center;color:var(--mut);padding:20px 20px 40px;font-size:15px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Жандармерия Российской империи</h1>
+  <p>Интерактивный урок с заданиями · Исторический факультет</p>
+  <p>Цифровые образовательные технологии · практическое занятие 1</p>
+  <div class="author">Выполнил: Дежит Денис Мартович, группа ИсО_305</div>
+</header>
+<div class="sticky"><span>Баллы</span><span id="score">0 / 0</span></div>
+<main class="wrap">
+
+<section class="card">
+  <span class="tag">Изучаем тему</span>
+  <h2>Что такое жандармерия</h2>
+  <p>Слово «жандарм» пришло из французского: <i>gens d’armes</i> значит «вооружённые люди». В России жандармы стали специальной полицией, которая отвечала за политический сыск и охрану порядка в империи. Их узнавали по голубым мундирам.</p>
+  <div class="tl">
+    <div><b>1825</b> — восстание декабристов. Николай I решает создать особый орган для надзора за общественными настроениями.</div>
+    <div><b>1826</b> — учреждено Третье отделение Собственной Его Императорского Величества канцелярии. Первым шефом жандармов становится А. Х. Бенкендорф.</div>
+    <div><b>1827</b> — образован Корпус жандармов.</div>
+    <div><b>1880</b> — Третье отделение упразднено, его функции переходят к Департаменту полиции МВД.</div>
+    <div><b>1917</b> — после Февральской революции Корпус жандармов упразднён.</div>
+  </div>
+  <p><b>Главные задачи:</b> политический сыск и борьба с революционным движением, охрана общественного порядка, надзор на железных дорогах. Сегодня жандармерия есть, например, во Франции: это полиция с военным статусом.</p>
+  <p style="color:var(--mut)">Прочитай материал и переходи к заданиям.</p>
+</section>
+
+<div id="tasks"></div>
+
+<section class="card" id="final">
+  <span class="tag">Итог</span>
+  <h2>Твой результат</h2>
+  <div class="big" id="fs">—</div>
+  <p id="fm">Выполни и проверь все задания, чтобы увидеть итог.</p>
+</section>
+</main>
+<footer>Дежит Денис Мартович · ИсО_305 · 2026</footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const T=[
+{type:"Задание 1 · Тест",title:"Выбери верный ответ",mode:"radio",items:[
+ ["Кто стал первым шефом жандармов?",["А. Х. Бенкендорф","М. Т. Лорис-Меликов","Л. В. Дубельт"],0],
+ ["Какой император учредил Третье отделение?",["Александр I","Николай I","Александр II"],1],
+ ["Какого цвета были мундиры жандармов?",["Зелёного","Красного","Голубого"],2],
+ ["Что означает французское gens d’armes?",["Вооружённые люди","Тайная служба","Охрана дорог"],0]]},
+{type:"Задание 2 · Соответствие",title:"Соедини личность и её роль",mode:"select",items:[
+ ["А. Х. Бенкендорф",["первый шеф жандармов","управляющий III отделением при Николае I","инициатор реформ 1880 года"],0],
+ ["Л. В. Дубельт",["первый шеф жандармов","управляющий III отделением при Николае I","инициатор реформ 1880 года"],1],
+ ["М. Т. Лорис-Меликов",["первый шеф жандармов","управляющий III отделением при Николае I","инициатор реформ 1880 года"],2]]},
+{type:"Задание 3 · Хронология",title:"Расставь события в порядке от раннего к позднему (кнопками ↑ ↓)",mode:"order",items:[
+ "Образован Корпус жандармов (1827)","Упразднено Третье отделение (1880)","Учреждено Третье отделение (1826)","Корпус жандармов упразднён (1917)"],order:[2,0,1,3]},
+{type:"Задание 4 · Пропуски",title:"Вставь пропущенные слова в текст",mode:"gaps",
+ text:"Слово «жандарм» происходит от выражения gens d’armes, то есть «{0} люди». Жандармы носили {1} мундиры. Должность главы жандармов называлась {2} жандармов.",
+ gaps:[["вооружённые","учёные","торговые"],["голубые","зелёные","серые"],["шеф","глава совета","казначей"]],ans:[0,0,0]},
+{type:"Задание 5 · Верно или неверно",title:"Оцени утверждения",mode:"radio",items:[
+ ["Корпус жандармов был образован в 1827 году.",["Верно","Неверно"],0],
+ ["Третье отделение подчинялось Министерству финансов.",["Верно","Неверно"],1],
+ ["Корпус жандармов упразднён после Февральской революции 1917 года.",["Верно","Неверно"],0],
+ ["Жандармерия сегодня есть во Франции.",["Верно","Неверно"],0]]},
+{type:"Задание 6 · Классификация",title:"Это была задача жандармерии или нет?",mode:"radio",items:[
+ ["Политический сыск",["Задача","Не задача"],0],
+ ["Сбор налогов",["Задача","Не задача"],1],
+ ["Надзор на железных дорогах",["Задача","Не задача"],0],
+ ["Преподавание в гимназиях",["Задача","Не задача"],1],
+ ["Борьба с революционным подпольем",["Задача","Не задача"],0]]}
+];
+const sh=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+const st=T.map(()=>null);
+function upd(){let g=0,t=0,d=0;st.forEach(s=>{if(s){g+=s[0];t+=s[1];d++}});$("#score").textContent=g+" / "+t;
+ const all=T.reduce((s,x,i)=>s+(x.items?x.items.length:x.gaps.length),0);
+ if(d===T.length){const p=Math.round(g/t*100);$("#fs").textContent=g+" из "+t+" ("+p+"%)";
+  $("#fm").textContent=p>=90?"Отлично! Ты настоящий знаток истории жандармерии.":p>=60?"Хороший результат. Перечитай материал и попробуй ещё раз.":"Стоит повторить тему. Перечитай материал сверху и обнови страницу.";
+  $("#final").scrollIntoView({block:"center"})}}
+T.forEach((k,n)=>{
+ const c=document.createElement("section");c.className="card";
+ let h=`<span class="tag">${k.type}</span><h2>${k.title}</h2>`;
+ if(k.mode==="radio")k.items.forEach((q,i)=>{h+=`<div class="q" data-i="${i}"><div>${i+1}. ${q[0]}</div><div class="opts">${q[1].map((o,j)=>`<label><input type="radio" name="t${n}q${i}" value="${j}">${o}</label>`).join("")}</div></div>`});
+ if(k.mode==="select")k.items.forEach((q,i)=>{h+=`<div class="q" data-i="${i}"><div><b>${q[0]}</b></div><select><option value="-1">— выбери —</option>${q[1].map((o,j)=>`<option value="${j}">${o}</option>`).join("")}</select></div>`});
+ if(k.mode==="order"){k._o=sh(k.items.map((_,i)=>i));h+=`<div class="ol"></div>`}
+ if(k.mode==="gaps"){let tx=k.text.replace(/\{(\d)\}/g,(m,d)=>`<select data-g="${d}"><option value="-1">…</option>${k.gaps[d].map((o,j)=>`<option value="${j}">${o}</option>`).join("")}</select>`);h+=`<p>${tx}</p>`}
+ h+=`<button>Проверить</button><div class="res"></div>`;c.innerHTML=h;$("#tasks").appendChild(c);
+ const res=c.querySelector(".res");
+ const drawO=()=>{const L=c.querySelector(".ol");L.innerHTML=k._o.map((v,p)=>`<div class="row"><span>${k.items[v]}</span><button class="sm" data-u="${p}">↑</button><button class="sm" data-d="${p}">↓</button></div>`).join("")};
+ if(k.mode==="order"){drawO();c.querySelector(".ol").onclick=e=>{const u=e.target.dataset.u,d=e.target.dataset.d,o=k._o;
+  if(u!==undefined&&+u>0){const p=+u;[o[p-1],o[p]]=[o[p],o[p-1]];drawO()}
+  if(d!==undefined&&+d<o.length-1){const p=+d;[o[p+1],o[p]]=[o[p],o[p+1]];drawO()}}}
+ c.querySelector("button:last-of-type").onclick=()=>{let g=0,t=0;
+  if(k.mode==="radio"||k.mode==="select")c.querySelectorAll(".q").forEach(q=>{const i=+q.dataset.i,a=k.items[i][2];t++;
+   const v=k.mode==="radio"?(q.querySelector("input:checked")||{}).value:q.querySelector("select").value;
+   const ok=v!==undefined&&+v===a;if(ok)g++;q.classList.remove("mk-ok","mk-bad");q.classList.add(ok?"mk-ok":"mk-bad")});
+  if(k.mode==="order"){t=k.order.length;k._o.forEach((v,p)=>{if(v===k.order[p])g++});c.querySelectorAll(".row").forEach((r,p)=>{r.classList.toggle("mk-ok",k._o[p]===k.order[p]);r.classList.toggle("mk-bad",k._o[p]!==k.order[p])})}
+  if(k.mode==="gaps")c.querySelectorAll("select").forEach(s=>{const ok=+s.value===k.ans[+s.dataset.g];t++;if(ok)g++;s.classList.remove("mk-ok","mk-bad");s.classList.add(ok?"mk-ok":"mk-bad")});
+  st[n]=[g,t];res.className="res "+(g===t?"good":"wrong");res.textContent=g===t?"Верно! "+g+" из "+t:"Верно "+g+" из "+t+". Исправь ошибки (они обведены красным) и проверь снова.";upd()};
+});
+upd();
+</script>
+</body>
+</html>
